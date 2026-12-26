@@ -43,7 +43,7 @@ Documenting privilege escalation walkthroughs on Medium — Three featured in **
 - **[Weather-Suite](https://weather-app-0u5m.onrender.com/)** — Python weather data tool
 - **[Portfolio Website](https://vivek0x.netlify.app/)** — All About Me
 - **[msh](https://github.com/ManX-Anon/Linux-Shell-From-Scratch)** — Linux Shell from Scratch (In Progress)
-- **[Signal](https://signalpap.netlify.app/)** — A Phishing Awareness Website
+- **[HireWise](https://signalpap.netlify.app/)** — A Phishing Awareness Website
 - **[NetWatch](https://github.com/ManX-Anon/network-sniffer)** — A Basic Network Sniffer (Command Line) Tool
 - **[Loksaar-Daily](https://loksaar-daily.netlify.app/)** — A Real-Time News Website
 
